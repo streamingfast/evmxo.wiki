@@ -102,9 +102,9 @@ Not investigated yet but this will be something important when we start running 
 
 Not prioritized yet
 
-[ ] Setup Postgres DB with dbt and visualization tool
-[ ] Test Git LFS and DVC
-[ ] Test Jupyter Notebook rich diff
-[ ] Setup Kubeflow
-[ ] Evaluate options for CI/CD
-[ ] Evaluate options for performance monitoring
+- [ ] Setup Postgres DB with dbt and visualization tool
+- [ ] Test Git LFS and DVC
+- [ ] Test Jupyter Notebook rich diff
+- [ ] Setup Kubeflow
+- [ ] Evaluate options for CI/CD
+- [ ] Evaluate options for performance monitoring
